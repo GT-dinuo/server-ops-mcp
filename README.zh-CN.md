@@ -4,6 +4,8 @@
 
 [![npm version](https://img.shields.io/npm/v/server-ops-mcp.svg)](https://www.npmjs.com/package/server-ops-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gt-dinuo-server-ops-mcp-325fcd99/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gt-dinuo-server-ops-mcp-325fcd99)
+
 
 通用服务器运维 MCP Server。让 Claude Code / Cursor / Codex 等 AI 工具，通过 `.mcp.json` 配置多个项目或服务器，完成**日志排查、系统资源查看、代码增删改查、Nginx / 证书管理**等运维操作。
 
